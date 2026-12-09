@@ -1,0 +1,23 @@
+appId: com.smarttable.counter
+productName: Smart Table Counter
+directories:
+  output: release
+  buildResources: build
+files:
+  - out/**
+  - package.json
+mac:
+  category: public.app-category.business
+  target:
+    - target: dmg
+      arch: [arm64, x64]
+  # Unsigned builds open with a Gatekeeper warning. For real distribution add an Apple Developer ID
+  # certificate and notarization (CSC_LINK / APPLE_ID env vars in CI).
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+# Put app icons in apps/counter-desktop/build/: icon.icns (mac), icon.ico (windows), icon.png (512x512).

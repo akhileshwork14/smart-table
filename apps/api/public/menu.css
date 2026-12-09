@@ -1,0 +1,21 @@
+:root { color-scheme: light; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f6f4f1; color: #1c1917; padding: 20px 16px 120px; }
+header h1 { margin: 0; font-size: 28px; }
+.muted { margin: 0 0 4px; color: #78716c; }
+main { display: flex; flex-direction: column; gap: 18px; margin-top: 18px; }
+.cat h2, #orders h2 { margin: 0 0 8px; font-size: 15px; letter-spacing: .04em; text-transform: uppercase; color: #78716c; }
+.item { display: flex; gap: 12px; justify-content: space-between; align-items: center; background: #fff; border-radius: 14px; padding: 14px; margin-bottom: 8px; }
+.item p { margin: 4px 0 0; color: #78716c; font-size: 14px; }
+.price { font-weight: 650; }
+.qty { display: flex; align-items: center; gap: 8px; }
+.qty button, #order { border: 0; border-radius: 999px; background: #e4572e; color: #fff; font-weight: 650; }
+.qty button { width: 32px; height: 32px; font-size: 18px; }
+.qty span { min-width: 16px; text-align: center; }
+#orders { margin-top: 28px; }
+.order { background: #fff; border-radius: 14px; padding: 14px; margin-bottom: 8px; }
+.order strong { float: right; font-size: 13px; }
+footer { position: fixed; left: 0; right: 0; bottom: 0; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: #fff; box-shadow: 0 -8px 24px rgba(0,0,0,.06); }
+#order { width: 100%; height: 48px; font-size: 16px; }
+#order:disabled { background: #d6d3d1; }
+.error { color: #b91c1c; }

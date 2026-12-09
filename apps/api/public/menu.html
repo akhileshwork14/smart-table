@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Menu</title>
+  <link rel="stylesheet" href="/customer/menu.css" />
+</head>
+<body>
+  <header>
+    <p id="place" class="muted">Loading menu…</p>
+    <h1 id="title">Menu</h1>
+  </header>
+  <main id="menu"></main>
+  <section id="orders" hidden>
+    <h2>Your orders</h2>
+    <div id="order-list"></div>
+  </section>
+  <footer id="cart" hidden>
+    <button id="order" type="button">Place order</button>
+  </footer>
+  <p id="error" class="error" hidden></p>
+  <script src="/customer/menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: smarttable
+      POSTGRES_PASSWORD: smarttable
+      POSTGRES_DB: smarttable
+    ports: ["5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+  redis:
+    image: redis:7
+    ports: ["6379:6379"]
+  emqx:
+    image: emqx/emqx:5.8.0
+    ports: ["1883:1883", "8883:8883", "18083:18083"]
+volumes:
+  pgdata:
